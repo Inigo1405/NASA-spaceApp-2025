@@ -177,12 +177,6 @@
         "role": "Analista de Datos",
         "specialty": "Ingeniero en Mecánica",
         "bio": "Astrónomo con experiencia como creador de contenido."
-      },
-      "member5": {
-        "name": "José Pablo Alonso Hernández",
-        "role": "Diseñador UX/UI",
-        "specialty": "Diseño de Interfaces",
-        "bio": "Diseñador creativo enfocado en crear experiencias de usuario intuitivas para aplicaciones científicas."
       }
     }
   },

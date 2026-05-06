@@ -89,25 +89,7 @@ const Team = () => {
       links: {
         linkedin: 'https://www.linkedin.com/in/ismael-ricardo-l%C3%B3pez-delgado-692773357/'
       },
-    },
-    {
-      id: 5,
-      name: t('team.members.member5.name'),
-      role: t('team.members.member5.role'),
-      specialty: t('team.members.member5.specialty'),
-      bio: t('team.members.member5.bio'),
-      avatar: (
-        <img
-          src="/JP.jpg"
-          alt="José Pablo Alonso Hernández"
-          className="w-28 h-28 rounded-full object-cover"
-        />
-      ),
-      links: {
-        linkedin: 'https://www.linkedin.com/in/jphajp/',
-        github: 'https://github.com/JPHAJP'
-      },
-    },
+    }
   ];
 
   return (
